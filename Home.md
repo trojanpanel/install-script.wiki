@@ -1,6 +1,6 @@
 # 介绍
 
-Trojan Panel一键安装脚本，目前支持Trojan-gfw+Caddy+Web+TLS，并配有Web控制面板，支持数据库版节点集群和单机版节点。
+一键安装Trojan Panel，一键安装Trojan-gfw+Caddy+Web+TLS，一键安装Trojan-go+Caddy+Web+TLS+Websocket，并配有Web控制面板，支持数据库版节点集群和单机版节点。
 
 所有服务基于Docker，容器化方便管理，服务包括Trojan-gfw，Trojan Panel前端/后端，MariaDB，Caddy。
 
