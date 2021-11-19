@@ -8,4 +8,6 @@ Caddy可以自动申请/续费证书。使用MariaDB而不是MySQL，为了占�
 
 ![ram](https://github.com/trojanpanel/install-script/blob/main/images/ram.png)
 
+![free](https://github.com/trojanpanel/install-script/blob/main/images/free.png)
+
 ![trojan-panel-docker](https://github.com/trojanpanel/install-script/blob/main/images/trojan-panel-docker.png)
