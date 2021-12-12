@@ -8,10 +8,3 @@
 
 Trojan Panel后端采用Go开发，Trojan Panel前端采用Vue.js。使用MariaDB而不是MySQL，为了占更少的内存，而且功能也足够用。Caddy可以自动申请/续签证书。综上，这是占内存最小而且不需要自己手动申请/续签证书的轻量级方案。实测，把所有服务器都部署完，1H1G的服务器足够用。
 
-![trojan-panel-docker](https://github.com/trojanpanel/install-script/blob/main/static/images/trojan-panel-docker.png)
-
-# 性能测试
-
-![ram](https://github.com/trojanpanel/install-script/blob/main/static/images/ram.png)
-
-![free](https://github.com/trojanpanel/install-script/blob/main/static/images/free.png)
