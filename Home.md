@@ -10,8 +10,10 @@ Trojan Panel后端采用Go开发，Trojan Panel前端采用Vue.js。使用MariaD
 
 # 相关视频
 
-[推荐一块开源免费的Trojan控制面板+详细安装教程](https://www.youtube.com/watch?v=GpYL79lT8Eg)
+Trojan Panel：
 
-[推荐一个跨平台客户端 支持SS/SSR/Trojan/Trojan-go节点](https://www.youtube.com/watch?v=GpYL79lT8Eg)
+[Trojan Panel搭建教程](https://www.youtube.com/watch?v=IxK-CUk7ais)
 
-[这个开源免费的Trojan控制面板又更新了](https://www.youtube.com/watch?v=IxK-CUk7ais)
+客户端：
+
+[Qv2ray使用教程](https://www.youtube.com/watch?v=GpYL79lT8Eg)
