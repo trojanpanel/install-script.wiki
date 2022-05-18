@@ -10,7 +10,7 @@
 
 Trojan Panel：
 
-[Trojan Panel搭建教程](https://www.youtube.com/watch?v=IxK-CUk7ais)
+[Trojan Panel搭建教程](https://www.youtube.com/watch?v=gaIMvfQfvVQ)
 
 客户端：
 
